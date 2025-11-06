@@ -1,0 +1,201 @@
+.offers {
+    width: 90%;
+    max-width: 1200px;
+    height: auto;
+    min-height: 500px;
+    display: flex;
+    margin: 100px auto;
+    padding: 60px 40px;
+    background: #000;
+    border-radius: 30px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+    color: white;
+}
+
+.offers-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+}
+
+.offers-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 40px;
+}
+
+.offer-badge {
+    background: white;
+    padding: 8px 20px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.offer-badge span {
+    color: #000;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.offers-left h1 {
+    font-size: 4rem;
+    font-weight: 800;
+    color: white;
+    margin: 0;
+    line-height: 1;
+}
+
+.gradient-text {
+    color: white;
+    margin-bottom: 15px !important;
+}
+
+.offer-subtitle {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #ccc;
+    margin: 10px 0 30px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.offer-features {
+    display: flex;
+    gap: 25px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #ccc;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.feature-icon {
+    font-size: 18px;
+}
+
+.cta-button {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 280px;
+    height: 65px;
+    background: white;
+    color: #000;
+    border: none;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 0 30px;
+    margin: 20px 0 15px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.cta-button:hover {
+    background: #f0f0f0;
+    transform: translateY(-3px);
+}
+
+.offer-note {
+    color: #999;
+    font-size: 14px;
+    font-weight: 400;
+    margin: 0;
+    max-width: 300px;
+}
+
+.offers-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.offer-image {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    /* Removed filter to keep product image in color */
+}
+
+.floating-tag {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+}
+
+.floating-tag span {
+    color: #000;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.discount-circle {
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    width: 100px;
+    height: 100px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    font-weight: 800;
+}
+
+.discount-circle span:first-child {
+    font-size: 24px;
+    line-height: 1;
+}
+
+.discount-circle span:last-child {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+    .offers-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .offers-left {
+        padding-right: 0;
+        text-align: center;
+        align-items: center;
+    }
+    
+    .offers-left h1 {
+        font-size: 3rem;
+    }
+}

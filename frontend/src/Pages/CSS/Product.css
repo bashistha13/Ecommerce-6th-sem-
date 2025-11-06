@@ -1,0 +1,176 @@
+/* Product.css - Shoe Store Styling */
+.product-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  padding: 20px 0;
+}
+
+.product-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.product-not-found {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.not-found-container {
+  text-align: center;
+  background: white;
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+  max-width: 500px;
+  width: 100%;
+}
+
+.not-found-container h2 {
+  color: #1a202c;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, #FF6B6B 0%, #FF8E53 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.not-found-container p {
+  color: #718096;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.not-found-container button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.not-found-container button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* Loading state for product page */
+.product-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.product-loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #e2e8f0;
+  border-top: 4px solid #667eea;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.product-loading p {
+  color: #718096;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+/* Animation for product page */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.product-container {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .product-container {
+    padding: 0 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .product-container {
+    padding: 0 20px;
+  }
+  
+  .not-found-container {
+    padding: 2rem 1.5rem;
+    margin: 0 20px;
+  }
+  
+  .not-found-container h2 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-container {
+    padding: 0 15px;
+  }
+  
+  .product-page {
+    padding: 10px 0;
+  }
+  
+  .not-found-container {
+    padding: 1.5rem 1rem;
+  }
+  
+  .not-found-container h2 {
+    font-size: 1.3rem;
+  }
+  
+  .not-found-container p {
+    font-size: 1rem;
+  }
+}
+
+/* Breadcrumb specific styling for product page */
+.product-page .breadcrum {
+  margin: 20px 0 40px 0;
+}
+
+/* Product display specific styling for product page */
+.product-page .productdisplay {
+  margin: 0;
+}
+
+/* Ensure proper spacing on mobile */
+@media (max-width: 768px) {
+  .product-page .breadcrum {
+    margin: 15px 0 30px 0;
+  }
+}

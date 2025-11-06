@@ -1,0 +1,359 @@
+/* FailurePage.css - Shoe Store Version */
+.failure-page {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+}
+
+.failure-card {
+  max-width: 500px;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  padding: 3rem 2.5rem;
+  text-align: center;
+  border: 1px solid #e2e8f0;
+  position: relative;
+  overflow: hidden;
+}
+
+.failure-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #FF6B6B, #FF8E53, #FF6B6B);
+}
+
+.failure-icon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  animation: shake 0.5s ease-in-out;
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+}
+
+.failure-card h2 {
+  color: #1a202c;
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+  background: linear-gradient(135deg, #FF6B6B 0%, #FF8E53 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.failure-card p {
+  color: #718096;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.transaction-id {
+  background: #f7fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1rem;
+  margin: 1.5rem 0;
+  text-align: left;
+}
+
+.transaction-id strong {
+  color: #2d3748;
+  font-weight: 600;
+}
+
+.transaction-id span {
+  color: #e53e3e;
+  font-family: "Monaco", "Consolas", monospace;
+  font-size: 0.9rem;
+  word-break: break-all;
+}
+
+/* Loading State */
+.failure-page:has(.loading) {
+  background: transparent;
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  color: #718096;
+  font-size: 1.1rem;
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #f1f5f9;
+  border-top: 3px solid #667eea;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 1rem;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Action Buttons */
+.failure-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.try-again {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 0.875rem 2rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 140px;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.try-again:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+}
+
+.try-again:active {
+  transform: translateY(0);
+}
+
+.continue {
+  background: transparent;
+  color: #4a5568;
+  border: 2px solid #cbd5e0;
+  padding: 0.875rem 2rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 140px;
+}
+
+.continue:hover {
+  background: #4a5568;
+  color: white;
+  border-color: #4a5568;
+  transform: translateY(-2px);
+}
+
+.continue:active {
+  transform: translateY(0);
+}
+
+/* Reason-specific styling */
+.reason-note {
+  background: #fffaf0;
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+  padding: 1rem;
+  margin: 1rem 0;
+  text-align: left;
+}
+
+.reason-note h4 {
+  color: #dd6b20;
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.reason-note p {
+  color: #c05621;
+  font-size: 0.9rem;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Support Section */
+.support-section {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.support-section p {
+  color: #718096;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.contact-support {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: #f7fafc;
+  display: inline-block;
+}
+
+.contact-support:hover {
+  color: white;
+  background: #667eea;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+/* Shoe Store Specific Elements */
+.shoe-store-note {
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  border-left: 4px solid #667eea;
+}
+
+.shoe-store-note h4 {
+  color: #2d3748;
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.shoe-store-note p {
+  color: #4a5568;
+  font-size: 0.9rem;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .failure-page {
+    padding: 1rem;
+    align-items: flex-start;
+    min-height: 100vh;
+  }
+
+  .failure-card {
+    padding: 2rem 1.5rem;
+    margin-top: 2rem;
+    border-radius: 16px;
+  }
+
+  .failure-card h2 {
+    font-size: 1.75rem;
+  }
+
+  .failure-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .try-again,
+  .continue {
+    width: 100%;
+    max-width: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .failure-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .failure-card h2 {
+    font-size: 1.5rem;
+  }
+
+  .failure-card p {
+    font-size: 1rem;
+  }
+
+  .failure-icon {
+    font-size: 3rem;
+  }
+  
+  .shoe-store-note {
+    padding: 1rem;
+  }
+}
+
+/* Animation for card entrance */
+@keyframes cardEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.failure-card {
+  animation: cardEntrance 0.6s ease-out;
+}
+
+/* Enhanced focus states for accessibility */
+.try-again:focus,
+.continue:focus,
+.contact-support:focus {
+  outline: 2px solid #667eea;
+  outline-offset: 2px;
+}
+
+/* Success state transition (if you want to add success page later) */
+.failure-card.success-state {
+  border-color: #48bb78;
+}
+
+.failure-card.success-state::before {
+  background: linear-gradient(90deg, #48bb78, #68d391, #48bb78);
+}
+
+/* Print styles */
+@media print {
+  .failure-actions,
+  .contact-support {
+    display: none;
+  }
+  
+  .failure-card {
+    box-shadow: none;
+    border: 1px solid #ccc;
+  }
+}

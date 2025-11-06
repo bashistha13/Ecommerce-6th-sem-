@@ -1,0 +1,247 @@
+.loginsignup {
+    width: 100%;
+    min-height: 100vh;
+    background: #000;
+    padding: 80px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.loginsignup-container {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    margin: auto;
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+    position: relative;
+    z-index: 2;
+    border: 1px solid #e0e0e0;
+}
+
+.loginsignup-header {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.loginsignup-badge {
+    background: #000;
+    padding: 8px 20px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.loginsignup-badge span {
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.loginsignup-container h1 {
+    margin: 0 0 10px 0;
+    color: #000;
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+.loginsignup-subtitle {
+    color: #666;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.loginsignup-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.loginsignup-fields input {
+    height: 60px;
+    width: 100%;
+    padding: 0 20px;
+    border: 2px solid #e0e0e0;
+    outline: none;
+    color: #000;
+    font-size: 16px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    background: #f8f8f8;
+}
+
+.loginsignup-fields input:focus {
+    border-color: #000;
+    background: white;
+    transform: translateY(-2px);
+}
+
+.loginsignup-fields input::placeholder {
+    color: #999;
+}
+
+.loginsignup-container button {
+    width: 100%;
+    height: 60px;
+    background: #000;
+    border: none;
+    margin-top: 30px;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.loginsignup-container button:hover {
+    background: #333;
+    transform: translateY(-3px);
+}
+
+.loginsignup-divider {
+    display: flex;
+    align-items: center;
+    margin: 30px 0;
+    color: #666;
+}
+
+.loginsignup-divider::before,
+.loginsignup-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: #e0e0e0;
+}
+
+.loginsignup-divider span {
+    padding: 0 15px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.loginsignup-social {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.social-btn {
+    flex: 1;
+    height: 50px;
+    border: 2px solid #e0e0e0;
+    background: white;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    color: #333;
+}
+
+.social-btn:hover {
+    border-color: #000;
+    transform: translateY(-2px);
+}
+
+.loginsignup-login {
+    margin-top: 25px;
+    color: #666;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.loginsignup-login span {
+    color: #000;
+    font-weight: 700;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    margin-left: 5px;
+}
+
+.loginsignup-login span:hover {
+    color: #333;
+    text-decoration: underline;
+}
+
+.loginsignup-agree {
+    display: flex;
+    align-items: flex-start;
+    margin-top: 20px;
+    gap: 12px;
+    color: #666;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.loginsignup-agree input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-top: 2px;
+    accent-color: #000;
+}
+
+.loginsignup-agree a {
+    color: #000;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.loginsignup-agree a:hover {
+    text-decoration: underline;
+}
+
+.shoe-store-benefits {
+    background: #f8f8f8;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 25px 0;
+    border-left: 4px solid #000;
+}
+
+.shoe-store-benefits h4 {
+    color: #000;
+    margin: 0 0 10px 0;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.shoe-store-benefits ul {
+    margin: 0;
+    padding-left: 20px;
+    color: #333;
+}
+
+.shoe-store-benefits li {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .loginsignup {
+        padding: 40px 15px;
+    }
+    
+    .loginsignup-container {
+        padding: 40px 30px;
+        max-width: 400px;
+    }
+    
+    .loginsignup-container h1 {
+        font-size: 2rem;
+    }
+}
